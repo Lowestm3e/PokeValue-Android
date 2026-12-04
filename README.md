@@ -46,7 +46,14 @@ This project is licensed under the MIT License.
 
 Forks and unofficial copies of this project are not supported.
 
+## 📖 Documentation
+
+Want to learn more about PokéValue, its design philosophy, technologies, and development?
+
+Read the [About PokéValue](about.md) documentation.
+
 ---
+
 
 <div align="center">
 
