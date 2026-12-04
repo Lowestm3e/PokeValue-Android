@@ -50,7 +50,7 @@ Forks and unofficial copies of this project are not supported.
 
 Want to learn more about PokéValue, its design philosophy, technologies, and development?
 
-Read the [About PokéValue](about.md) documentation.
+Read the [About PokéValue]([about.md](https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md)) documentation.
 
 ---
 
