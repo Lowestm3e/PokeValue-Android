@@ -48,9 +48,7 @@ Forks and unofficial copies of this project are not supported.
 
 ## 📖 Documentation
 
-Want to learn more about PokéValue, its design philosophy, technologies, and development?
-
-Read the [About PokéValue]([about.md](https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md)) documentation.
+Learn more about PokeValue, its goals, design philosophy, technologies, and development in the [About PokeValue](https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md) documentation.
 
 ---
 
