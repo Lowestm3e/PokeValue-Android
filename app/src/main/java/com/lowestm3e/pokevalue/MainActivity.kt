@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             PokeValueTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "UI",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
